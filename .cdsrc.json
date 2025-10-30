@@ -1,0 +1,17 @@
+{
+    "requires":{
+      "db": {
+        "kind": "postgres",
+        "impl": "@cap-js/postgres",
+        "credentials": {
+          "host": "ep-floral-dawn-ad5a9al9-pooler.c-2.us-east-1.aws.neon.tech",
+          "port": 5432,
+          "user": "neondb_owner",
+          "password": "npg_rgbK1Qo3jJEq",
+          "database": "neondb",
+          "ssl":true
+        }
+      }   
+
+    }
+}
